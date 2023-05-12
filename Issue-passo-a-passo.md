@@ -46,8 +46,31 @@ git push -u origin nome_branch
 ```
 
 ### 🐱‍🚀 Documentando seu merge request
+#### 1. Abrindo Pull Request
+
+No momento que você der `push` nas suas alterações, acesse a aba de Pull Requests. 
+
+Você deve criar um novo Pull Request ao clicar no botão `Compare & pull request` ou em apenas `new pull request`.
+
+![image](https://github.com/sammid37/MPS/assets/23618006/0fd33deb-ea7c-4433-aabf-28710456af60)
+
+#### 2. Documentando
+
+Ao criar uma novo **Pull Request**, você deve preencher:
+* O corpo do Pull Request com o número da issue que ela se refere, por exemplo: `#10`
+* Inserir a milestone (etapa que o projeto se encontra)
+* Inserir um reviewer do trabalho feito (a decidir quem serão os _reviewers_)
+* Inserir label de Pull Request
+
+Feito isso, basta clicar no botão `Create Pull Request`.
+![image](https://github.com/sammid37/MPS/assets/23618006/ffaeb1b5-6592-435b-809f-5e05a56a7752)
 
 ### 🐱‍🚀 Inserindo evidências nos comentários da issue
+Evidências do que foi feito são importantes para que se possa ver o seu progresso na resolução da issue. 
+
+E uma vez feita a resolução, altere a label de **`Developing`** para **`Pull Request`**. 
+
+Quando as avaliações do Pull Request forem realizadas, a label passará a ser de: **`Pull Request`** para **`Review`** e de **`Review`** para **`Done`**. E aí a issue será fechada.
 
 ## 🐱‍👓 É isto! 
 ![Sailor Moon cat pc](https://64.media.tumblr.com/tumblr_layocx33Y11qaz2p3o1_500.gif)
